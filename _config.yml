@@ -84,6 +84,7 @@ author:
   avatar           : "profile.png"
   bio              : "Politechnika Koszalińska, Wydział Elektroniki i Informatyki"
   location         : "Koszalin"
+  location_url     : "https://www.google.com/maps/search/?api=1&query=Politechnika%20Koszali%C5%84ska%20Wydzia%C5%82%20Elektroniki%20i%20Informatyki%2C%20%C5%9Aniadeckich%202%2C%20Koszalin%2C%20Polska"
   employer         :
   pubmed           :  # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   scopus           : "https://www.scopus.com/authid/detail.uri?authorId=23570682300"
